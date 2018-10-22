@@ -1,1 +1,5 @@
-Welcome to the gameevidence wiki!
+# How to build
+In root folder of project:
+{{mvn clean install}}
+
+
