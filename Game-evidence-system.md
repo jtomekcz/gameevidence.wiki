@@ -1,3 +1,6 @@
+## Database
+Is using H2 database. For create tables use scripts in [README.txt](https://github.com/jtomekcz/gameevidence/blob/master/README.txt)
+
 ## How to build
 In root folder of project:
 `mvn clean install`
@@ -13,8 +16,4 @@ All REST services needs basic authorization:
 * password: user123 (is defined by placeholder in application.properties)
 
 For testing of services can be used [SoapUi project](https://github.com/jtomekcz/gameevidence/blob/master/SoapUI/game-evidence-soapui-project.xml)
-
-## Database
-Is using H2 database. For create tables use scripts in [README.txt](https://github.com/jtomekcz/gameevidence/blob/master/README.txt)
-
 
